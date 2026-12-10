@@ -1,2 +1,42 @@
-# RohanBhadiyadra_AI_For_Business_Portfolio
-Applied AI for Business Learning Portfolio – Hands-On Projects
+# Applied AI Solutions for Business and Technology
+
+**Rohan Bhadiyadra**  
+**Applied AI for Business Learning Portfolio – Hands-On Projects**
+
+## About This Portfolio
+
+This portfolio brings together seven course projects covering foundational and applied machine learning. The work explores the process of understanding data, preparing features, selecting models, evaluating results, and communicating findings for practical business and technology problems.
+
+## Reflection
+
+Across these modules, I developed a stronger understanding of how different machine learning methods solve different types of problems. The classification and support vector machine projects helped me study supervised learning, model performance, feature scaling, and hyperparameter tuning. Decision trees showed how a model can make predictions using interpretable rules, while dimensionality reduction introduced techniques for simplifying complex datasets. The artificial neural network and natural language processing modules extended my understanding to more flexible models and text-based applications.
+
+The skills emphasized throughout the course include data preprocessing, model training and evaluation, parameter tuning, interpreting results, and visualization. A key lesson was that choosing a model is only part of the task: data quality, appropriate evaluation, and clear explanations also matter.
+
+These projects provide a foundation for tackling real-world machine learning problems such as customer classification, fraud or anomaly detection, operational decision support, and text analysis. The support vector machine project particularly highlights the importance of feature scaling and comparing model configurations rather than relying on an initial accuracy score.
+
+## AI Application Statement
+
+I used generative AI assistance to help organize and draft this portfolio README, explain machine learning concepts, and improve the clarity of my written reflection. AI assistance was also used to prepare explanations related to the support vector machine assignment. I am responsible for checking the accuracy of the descriptions and ensuring that the linked notebooks and project outputs reflect the work I actually completed.
+
+## Projects Completed in This Course
+
+| Project | Chapter | Topic | Project Notebook / File |
+| --- | --- | --- | --- |
+| Project 1 | Chapter 1 | Machine Learning Review | Link to be added |
+| Project 2 | Chapter 3 | Classification | Link to be added |
+| Project 3 | Chapter 5 | Support Vector Machines | Link to be added |
+| Project 4 | Chapter 6 | Decision Trees | Link to be added |
+| Project 5 | Chapter 8 | Dimensionality Reduction | Link to be added |
+| Project 6 | Chapter 10 | Artificial Neural Networks | Link to be added |
+| Project 7 | Chapter 16 | Natural Language Processing | Link to be added |
+
+## Links to Project Notebooks
+
+**Google Drive portfolio folder:** Link to be added once the `AI_For_Business` folder is created and shared with **Anyone with the link – Viewer**.
+
+The folder should contain all seven completed course projects, including the Word document for Project 1 if applicable.
+
+---
+
+*Project and folder links are intentionally left blank until their actual shareable URLs are available.*
