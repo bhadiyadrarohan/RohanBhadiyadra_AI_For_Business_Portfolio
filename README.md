@@ -33,9 +33,9 @@ I used generative AI assistance to help organize and draft this portfolio README
 
 ## Links to Project Notebooks
 
-**Google Drive portfolio folder:** [Open the folder containing all eight files](https://drive.google.com/drive/folders/15AS7pHblGOAFTcTLtjjwM-tyWtQMyANW?usp=share_link)
+**Google Drive portfolio folder:** [Open the folder containing all seven files](https://drive.google.com/drive/folders/15AS7pHblGOAFTcTLtjjwM-tyWtQMyANW?usp=share_link)
 
-The folder contains all eight portfolio files, including the Module 1 Project 1 PDF and the course project notebooks.
+The folder contains all seven portfolio files, including the Module 1 Project 1 PDF and the course project notebooks.
 
 ---
 
