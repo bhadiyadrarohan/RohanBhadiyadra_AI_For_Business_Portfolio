@@ -24,12 +24,12 @@ I used generative AI assistance to help organize and draft this portfolio README
 | Project | Chapter | Topic | Project Notebook / File |
 | --- | --- | --- | --- |
 | Project 1 | Chapter 1 | Machine Learning Review | Link to be added |
-| Project 2 | Chapter 3 | Classification | Link to be added |
-| Project 3 | Chapter 5 | Support Vector Machines | Link to be added |
-| Project 4 | Chapter 6 | Decision Trees | Link to be added |
-| Project 5 | Chapter 8 | Dimensionality Reduction | Link to be added |
-| Project 6 | Chapter 10 | Artificial Neural Networks | Link to be added |
-| Project 7 | Chapter 16 | Natural Language Processing | Link to be added |
+| Project 2 | Chapter 3 | Classification | [Open in Google Colab](https://colab.research.google.com/drive/1D51ciEVSOP9vxH095MBjGh8pJxPE-toa?usp=sharing) |
+| Project 3 | Chapter 5 | Support Vector Machines | [Open in Google Colab](https://colab.research.google.com/drive/1GxJMQTA6Xbe68cfNlsKyPwkyS_JX01Av?usp=sharing) |
+| Project 4 | Chapter 6 | Decision Trees | [Open in Google Colab](https://colab.research.google.com/drive/1b42lPoZ1FKJbSdDspC6jMa8UsUAzowHQ?usp=sharing) |
+| Project 5 | Chapter 8 | Dimensionality Reduction | [Open in Google Colab](https://colab.research.google.com/drive/13GHO18oBIKlszVGwSkMAoZdtMFc8rPuj?usp=sharing) |
+| Project 6 | Chapter 10 | Artificial Neural Networks | [Open in Google Colab](https://colab.research.google.com/drive/1a8Z8mdYPUCTSsJIRtE0IIigcPatu8Hml?usp=sharing) |
+| Project 7 | Chapter 16 | Natural Language Processing | [Open in Google Colab](https://colab.research.google.com/drive/1IjTTSZx25yYYELBoz-U-B-Yf55-CfV-J?usp=sharing) |
 
 ## Links to Project Notebooks
 
@@ -39,4 +39,4 @@ The folder should contain all seven completed course projects, including the Wor
 
 ---
 
-*Project and folder links are intentionally left blank until their actual shareable URLs are available.*
+*Project 1 and the Google Drive portfolio folder still need public links. The six Colab links above were supplied by the project owner; their permissions have not been independently verified.*
