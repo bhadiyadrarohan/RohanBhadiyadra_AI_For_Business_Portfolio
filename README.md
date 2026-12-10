@@ -23,7 +23,7 @@ I used generative AI assistance to help organize and draft this portfolio README
 
 | Project | Chapter | Topic | Project Notebook / File |
 | --- | --- | --- | --- |
-| Module 1 — Project 1 | Chapter 2 | End-to-End Machine Learning Project | PDF attached in this conversation; Google Drive link pending |
+| Module 1 — Project 1 | Chapter 2 | End-to-End Machine Learning Project | [Open portfolio folder](https://drive.google.com/drive/folders/15AS7pHblGOAFTcTLtjjwM-tyWtQMyANW?usp=share_link) |
 | Project 2 | Chapter 3 | Classification | [Open in Google Colab](https://colab.research.google.com/drive/1D51ciEVSOP9vxH095MBjGh8pJxPE-toa?usp=sharing) |
 | Project 3 | Chapter 5 | Support Vector Machines | [Open in Google Colab](https://colab.research.google.com/drive/1GxJMQTA6Xbe68cfNlsKyPwkyS_JX01Av?usp=sharing) |
 | Project 4 | Chapter 6 | Decision Trees | [Open in Google Colab](https://colab.research.google.com/drive/1b42lPoZ1FKJbSdDspC6jMa8UsUAzowHQ?usp=sharing) |
@@ -33,10 +33,10 @@ I used generative AI assistance to help organize and draft this portfolio README
 
 ## Links to Project Notebooks
 
-**Google Drive portfolio folder:** Link to be added once the `AI_For_Business` folder is created and shared with **Anyone with the link – Viewer**.
+**Google Drive portfolio folder:** [Open the folder containing all eight files](https://drive.google.com/drive/folders/15AS7pHblGOAFTcTLtjjwM-tyWtQMyANW?usp=share_link)
 
-The folder should contain all seven completed course projects, including the Module 1 Project 1 PDF.
+The folder contains all eight portfolio files, including the Module 1 Project 1 PDF and the course project notebooks.
 
 ---
 
-*The attached Chapter 2 End-to-End Machine Learning PDF is Module 1 — Project 1. Its Google Drive link and the shared portfolio folder link are pending. The six Colab links above were supplied by the project owner; their permissions have not been independently verified.*
+*The Chapter 2 End-to-End Machine Learning PDF is Module 1 — Project 1. The project owner provided the Google Drive folder link above and confirmed it contains all eight portfolio files. The six Colab links above were also supplied by the project owner; link permissions have not been independently verified.*
